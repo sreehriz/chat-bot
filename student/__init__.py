@@ -1,0 +1,1 @@
+"""CampusMate student UI package."""

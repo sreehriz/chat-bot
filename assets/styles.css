@@ -1,0 +1,157 @@
+/* ==========================================================================
+   CampusMate UI Stylesheet
+   Theme: Navy Blue, Crisp White & Subtle Blue Accents
+   ========================================================================== */
+
+:root {
+    --cm-navy: #0f294a;
+    --cm-navy-light: #1a3d6d;
+    --cm-accent: #2563eb;
+    --cm-accent-hover: #1d4ed8;
+    --cm-accent-soft: #eff6ff;
+    --cm-bg: #f8fafc;
+    --cm-surface: #ffffff;
+    --cm-border: #e2e8f0;
+    --cm-text: #0f172a;
+    --cm-text-muted: #475569;
+    --cm-success-bg: #ecfdf5;
+    --cm-success-text: #065f46;
+    --cm-warn-bg: #fffbeb;
+    --cm-warn-text: #92400e;
+    --cm-radius: 12px;
+}
+
+.gradio-container {
+    background-color: var(--cm-bg) !important;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif !important;
+    color: var(--cm-text) !important;
+    max-width: 1360px !important;
+    margin: 0 auto !important;
+}
+
+/* Header Banner */
+.cm-header {
+    background: linear-gradient(135deg, var(--cm-navy) 0%, var(--cm-navy-light) 100%);
+    color: #ffffff;
+    padding: 18px 24px;
+    border-radius: var(--cm-radius);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 4px 14px rgba(15, 41, 74, 0.14);
+}
+
+.cm-header-title {
+    margin: 0;
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+}
+
+.cm-header-subtitle {
+    margin: 4px 0 0 0;
+    font-size: 0.9rem;
+    color: #dbeafe;
+}
+
+.cm-header-badge {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Sidebar & Cards */
+.cm-card {
+    background: var(--cm-surface);
+    border: 1px solid var(--cm-border);
+    border-radius: var(--cm-radius);
+    padding: 14px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.cm-section-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--cm-navy);
+    margin: 0 0 10px 0;
+}
+
+/* Status Pill */
+.cm-status-box {
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.84rem;
+    line-height: 1.45;
+    border: 1px solid var(--cm-border);
+    background: var(--cm-accent-soft);
+    color: var(--cm-navy);
+}
+
+.cm-status-warn {
+    background: var(--cm-warn-bg);
+    color: var(--cm-warn-text);
+    border-color: #fde68a;
+}
+
+.cm-status-ok {
+    background: var(--cm-success-bg);
+    color: var(--cm-success-text);
+    border-color: #a7f3d0;
+}
+
+/* Suggested Prompt Buttons */
+.cm-prompt-btn button {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    background: var(--cm-accent-soft) !important;
+    color: var(--cm-navy) !important;
+    border: 1px solid #bfdbfe !important;
+    border-radius: 10px !important;
+    font-size: 0.86rem !important;
+    font-weight: 500 !important;
+    padding: 8px 12px !important;
+    transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+
+.cm-prompt-btn button:hover {
+    background: #dbeafe !important;
+    border-color: var(--cm-accent) !important;
+}
+
+/* Primary Buttons */
+.cm-primary-btn button {
+    background: var(--cm-navy) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+.cm-primary-btn button:hover {
+    background: var(--cm-navy-light) !important;
+}
+
+/* Chatbot Panel */
+.cm-chatbot {
+    border: 1px solid var(--cm-border) !important;
+    border-radius: var(--cm-radius) !important;
+    background: var(--cm-surface) !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .cm-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

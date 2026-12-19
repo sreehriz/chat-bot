@@ -1,0 +1,1 @@
+"""CampusMate configuration package."""

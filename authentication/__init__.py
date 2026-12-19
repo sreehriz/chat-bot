@@ -1,0 +1,1 @@
+"""CampusMate authentication package."""
